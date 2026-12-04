@@ -518,9 +518,9 @@ With `--wait` the command prints the clone:
 >s2ctl server clone l1s12345 --name web-2 --wait
 ```
 
-Cloning is available when the location and the OS of the server support it;
-otherwise the API refuses it. The name of a clone of a Windows server is its host
-name and is no longer than 15 characters.
+Cloning is available when the location of the server supports it and the server
+was created from an OS image; otherwise the API refuses it. The name of a clone
+of a Windows server is its host name and is no longer than 15 characters.
 
 > **Warning:** do not stop a clone of a Windows server until its OS has applied
 > the new settings at the first start, otherwise the clone keeps the addresses and
